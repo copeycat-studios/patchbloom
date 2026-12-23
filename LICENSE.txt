@@ -1,0 +1,64 @@
+CopeyCat License 1.0 (CCL 1.0)
+
+Project: PatchBloom
+Project URL: https://github.com/copeycat-studios/patchbloom
+Release or commit: 1.0.0
+Copyright (c) 2026 CopeyCat Studio
+Licensing contact: melodystudio90@gmail.com
+AI training: Permission required
+
+1. Scope and acceptance
+
+The named copyright holder (Licensor) offers these terms to each person or entity (you) receiving the identified release. Software means the original code and accompanying documentation the Licensor explicitly distributes under this notice, in source or compiled form. It excludes separately licensed components, media, datasets, trademarks and external services. No rights in other releases are implied.
+
+By exercising a right that requires this permission you accept these terms. If acting for an entity, you must have authority to bind it. This license does not limit rights you already have by law, including applicable copyright exceptions.
+
+2. Grant and duration
+
+Subject to all conditions below, the Licensor grants you a worldwide, non-exclusive, royalty-free right to run, host, study, reproduce, adapt, translate, modify, display, communicate and distribute the Software, alone or within a larger work, for the full remaining copyright term from receipt of the licensed release. No fee or other monetary consideration is due under this grant. Compliance with these conditions is the consideration for permission. Non-use, including for more than one year, does not by itself cause the grant to lapse.
+
+You may keep your changes private. You need not publish source code. You retain your rights in original additions. You may set separate terms for those additions only if recipients can still exercise their rights in the covered Software. Each recipient gets permission directly from the Licensor under this same notice. You cannot sell, assign or sublicense the Licensor's rights.
+
+3. Commercial threshold
+
+Personal, educational, teaching and research uses without commercial advantage are free regardless of revenue. Commercial use includes paid products, advertising, subscriptions, client services and internal business operations. For commercial use you must meet the revenue test below, including when offering hosted access. A contractor and the client using the Software must each qualify or obtain separate permission.
+
+At the start of commercial use and at each calendar month-end, total the gross operating revenue of your business and all entities controlling, controlled by or under common control with it for the immediately preceding 12 months, or since formation if shorter. Control means power to direct management or more than half of voting rights. Count worldwide revenue from all activities before expenses, excluding intra-group sales, refunds, taxes collected for governments, loans and equity investment. For individuals count business receipts, excluding unrelated personal wages. Convert foreign receipts to Indian rupees using a consistently applied published exchange rate on the receipt date.
+
+Up to and including INR 1,000,000 (ten lakh rupees) qualifies. Above that limit, obtain a separate written commercial license from the Licensor before starting or continuing commercial use. If you exceed the limit after qualifying, you may maintain existing operations for 30 calendar days from the first failed check solely to arrange permission or stop commercial use. No new deployments or sales during that period. Permission for qualifying use resumes when the test is met again, subject to section 8. No automatic charges or retroactive royalties apply. The Licensor sets any separate price and may decline. Contact the Licensor at the address above.
+
+4. Credit and redistribution
+
+With every distributed copy or substantial portion include this complete license with its original project notice, copyright and attribution notices. For binaries, include them in accompanying documentation or an accessible legal screen. For hosted user interfaces, provide the same information through an accessible credits or legal link. For APIs include it in the API documentation. Identify modified releases with the modifier's name, date and a brief description of material changes. Do not imply authorship of the original, official status or endorsement.
+
+5. Resale
+
+You may share unchanged copies free of charge with credit. You may not charge for access to or copies of the Software alone, including through a subscription, if your only changes are branding, packaging, formatting, compilation, translation or cosmetic edits. Paid distribution or hosting requires substantial new functionality or integration into a larger product with independent practical value, and compliance with section 3. You may charge separately for genuine installation, consulting or support under section 3. A separate written agreement may authorize other arrangements.
+
+6. AI training
+
+Only the exact notice value "Allowed" permits copying the Software into a training dataset or using it to train or fine-tune a machine learning model, subject to all other conditions. "Permission required", an absent choice or any other value grants no such permission. Obtain separate written consent first unless applicable law independently permits the activity. Ordinary inference, code review and retrieval without model training remain subject to the general grant. This section does not grant rights in third-party inputs or outputs.
+
+7. Other rights
+
+The Licensor retains all rights not expressly granted. No patent or trademark license is granted. Preserve third-party notices and comply separately with all applicable third-party terms. If you cannot satisfy both sets of conditions, do not distribute the combination. No contribution transfers ownership or automatically changes its license.
+
+8. Breach and continuity
+
+Permissions for a use outside the grant do not arise. If you breach a condition, stop the offending activity immediately. Your rights terminate if the breach remains uncured 30 calendar days after you learn of it or receive written notice, whichever comes first. This period does not extend the commercial transition in section 3. After termination, stop using and distributing the Software under this license. Reinstatement requires the Licensor's written consent. Compliant recipients keep their independent grants. Notices on retained lawful copies, ownership, disclaimers, liability limits and accrued claims survive termination.
+
+While you comply, the grant is irrevocable to the extent allowed by law. A later version, website edit or withdrawal does not change terms already granted. Keep a copy of the notice and license supplied with your release.
+
+9. Warranty and liability
+
+To the fullest extent permitted by law, the Software is provided as is and as available, without warranties, including title, non-infringement, merchantability or fitness for a particular purpose. You are responsible for testing, security and backups. No support or updates are promised. To the extent permitted by law, the Licensor and contributors are not liable for damages arising from the Software or its use, including lost profits, lost data or interruption, even if warned of the risk. Nothing excludes liability or consumer rights that cannot lawfully be excluded.
+
+10. Governing terms
+
+Indian law governs, subject to mandatory local protections. Disputes may be brought before courts of competent jurisdiction. If a provision is unenforceable, the remainder continues to the extent legally possible. A waiver must be in writing. A separate written agreement with the Licensor prevails only for the parties and uses it expressly covers.
+
+CopeyCat Studio publishes this template. It does not act as licensing agent or certify ownership by providing the generator. Anyone may reproduce this license text unchanged, fill in the notice and distribute it with software. Changed terms must use a different license name. This template permission grants no rights to studio logos.
+
+End of CopeyCat License 1.0
+
+
